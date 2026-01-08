@@ -1,0 +1,87 @@
+body {
+  min-height: 500vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at top, rgba(0, 255, 180, 0.35), transparent 60%),
+    radial-gradient(ellipse at 70% 20%, rgba(0, 200, 255, 0.30), transparent 55%),
+    radial-gradient(ellipse at 30% 40%, rgba(120, 90, 255, 0.28), transparent 60%),
+    linear-gradient(180deg, #020617, #01030F);
+}
+
+h1{
+    color: white;
+}
+
+.menu-bar {
+  background: linear-gradient(120deg, #2a21ac 0%, #28b467 100%);
+  display: flex;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  padding: 0 50px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.item {
+  color: white;
+  background-color: transparent;
+  font-size: 36px;
+  display: inline-block;
+  box-sizing: border-box;
+  padding: 14px 20px;
+}
+
+.item.title {
+  font-weight: 600;
+}
+
+.item:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+a {
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+a::before,
+a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #ffffff;
+  transition: all 0.5s;
+}
+
+a::before {
+  top: 0;
+  left: 0;
+}
+
+a::after {
+  bottom: 0;
+  right: 0;
+}
+
+a:hover::before {
+  width: 100%;
+  transition: width 0.25s ease-in-out;
+}
+
+a:hover::after {
+  width: 100%;
+  transition: width 0.25s ease-in-out 0.25s;
+}
+
+.big{
+ position: relative;
+  left: 200px;
+  font-size: 50px;
+  color: rgb(255, 255, 255);
+}
+.bigtwo{
+  position: relative;
+  bottom: 200px;
+  font-size: 50px;
+  color: rgb(255, 255, 255);
+}
