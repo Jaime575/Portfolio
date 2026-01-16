@@ -1,5 +1,5 @@
 body {
-  min-height: 500vh;
+  min-height: 100vh;
   margin: 0;
   background:
     radial-gradient(ellipse at top, rgba(0, 255, 180, 0.35), transparent 60%),
@@ -8,8 +8,13 @@ body {
     linear-gradient(180deg, #020617, #01030F);
 }
 
+
+
 h1{
     color: white;
+  font-family: "Bubblegum Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .menu-bar {
@@ -38,6 +43,7 @@ h1{
   background-color: rgba(0, 0, 0, 0.1);
 }
 a {
+  color:white;
   text-decoration: none;
   position: relative;
   overflow: hidden;
@@ -73,15 +79,99 @@ a:hover::after {
   transition: width 0.25s ease-in-out 0.25s;
 }
 
-.big{
- position: relative;
-  left: 200px;
+.mywork{
+  font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
   font-size: 50px;
-  color: rgb(255, 255, 255);
-}
-.bigtwo{
   position: relative;
-  bottom: 200px;
-  font-size: 50px;
-  color: rgb(255, 255, 255);
+ right:-900px;
+}
+
+.myworkalign{
+  font-family: "Italianno", cursive;
+  font-size: 100px;
+  font-weight: 400;
+  font-style: normal;
+  position: relative;
+  right:-200px;
+}
+.myworkimg{
+  position: relative;
+  left: 150px;
+}
+
+img{
+  display: block;
+  margin-left: 20px;
+  margin-right: auto;
+  width: 10%;
+  height: auto;
+}
+
+.aboutimg{
+  width:250px;
+  height:auto;
+  position: relative;
+  left: 105px;
+}
+
+.divider-img {
+  border-bottom: 5px solid #ffffff;
+  height: 0;
+  margin: 1em 0;
+   position: relative;
+  top: -700px;
+}
+
+.aboutfont {
+  font-family: "Rock Salt", cursive;
+  font-weight: 400;
+  font-style: normal;
+ font-size: 100px;
+ position: relative;
+ left: 750px;
+}
+.aboutborder {
+  border: #000000 5px solid;
+  display: inline-block; 
+  padding: 20px;
+  background-color: #ffffff;
+  color: #000000;
+  font-style: italic;
+  position: relative;
+  top: -205px;
+  left: 430px; 
+}
+
+.homeimg{
+  border: #000000 5px solid;
+  height: auto;
+  width: 275px;
+  position: relative;
+  left: 1200px;
+  top: -525px;
+}
+
+.homeborder {
+  font-family: "Rock Salt", cursive;
+  font-weight: 400;
+  font-style: normal;
+ font-size: 100px;
+ position: relative;
+ left: 200px;;
+}
+
+.divider-line {
+  border-bottom: 5px solid #ffffff;
+  height: 0;
+  margin: 1em 0;
+   position: relative;
+  top: -500px;
+}
+
+.homefont{
+  position: relative;
+  top: -900px;
+  left: 1525px;
 }
